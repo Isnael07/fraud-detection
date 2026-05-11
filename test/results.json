@@ -1,0 +1,35 @@
+{
+  "expected": {
+    "total": 54100,
+    "fraud_count": 24058,
+    "legit_count": 30042,
+    "fraud_rate": 0.4447,
+    "legit_rate": 0.5553,
+    "edge_case_count": 797,
+    "edge_case_rate": 0.0147
+  },
+  "p99": "277.38ms",
+  "scoring": {
+    "breakdown": {
+      "false_positive_detections": 386,
+      "false_negative_detections": 433,
+      "true_positive_detections": 23450,
+      "true_negative_detections": 29466,
+      "http_errors": 0
+    },
+    "failure_rate": "1.52%",
+    "weighted_errors_E": 1685,
+    "error_rate_epsilon": 0.031358,
+    "p99_score": {
+      "value": 556.93,
+      "cut_triggered": false
+    },
+    "detection_score": {
+      "value": 535.6,
+      "rate_component": 1503.66,
+      "absolute_penalty": -968.06,
+      "cut_triggered": false
+    },
+    "final_score": 1092.53
+  }
+}
